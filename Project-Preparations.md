@@ -1,8 +1,8 @@
 # Unity Version
-Execute the project using 2021.3.9f1
+Execute the project using **2021.3.9f1**
 
 # Input System
-The new input system let the developers manage multiple inputs
+Exousia uses the new unity input system which allow an easier develop of the videogame
 
 ## Installation
 On **package manager** search for "input system" and install it. _remember change the packages to Unity Registry_
