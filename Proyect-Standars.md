@@ -1,9 +1,4 @@
-# Folder Structure
 
-The structure of the folders is according to the criteria of the team:
-- 
-
-![image](https://user-images.githubusercontent.com/60901794/189513263-b3573c3c-f793-4fb0-9120-c28316d81a60.png)
 
 
 # Scripts
