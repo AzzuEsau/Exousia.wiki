@@ -40,4 +40,26 @@ To read a button:
 The tilemap rules let us develop a tilemap just using a brush, Unity decide which sprite will use depending on the rules
 
 To install it go to the Package Manager and install Tilemap Extras
+
 ![imagen](https://user-images.githubusercontent.com/70982281/190940320-9b4dbf96-0b98-4fe6-b55b-8d426e66a82c.png)
+
+## Create Rules
+The rules are defined by the developer, to only use one block to create a map, to do it do a right click in the Project window and select create a new rule
+
+![imagen](https://user-images.githubusercontent.com/70982281/190942135-96c6dacc-dc9f-456c-b371-88cee925de22.png)
+
+Then we can create any rule we want, as the example
+
+![imagen](https://user-images.githubusercontent.com/70982281/190942178-bf3d7865-9ede-4a1a-bd37-1233b345a632.png)
+
+Where the first srpte is the default image and the defaul sprite (if the rule doesn't match to anything)
+
+![imagen](https://user-images.githubusercontent.com/70982281/190942262-fbf016f0-57a7-4515-9cee-f955cedec973.png)
+
+Then we have a list of rules, we define the rule
+
+![imagen](https://user-images.githubusercontent.com/70982281/190942293-59b73f9b-9017-4a44-a12b-22122da9d729.png)
+
+
+
+
