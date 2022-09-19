@@ -36,6 +36,26 @@ To read a button:
 
 
 # Tilemap
+Tilemap is a powerful tool which allow the developer create maps in an easy way, like painting a map, background, etc.
+
+## Create Tilemap
+Unity by default use has installed the tilemap feature, to create a new one just add it to the scene
+
+![imagen](https://user-images.githubusercontent.com/70982281/190942625-b42cd357-7f3a-4fcc-8e12-4dd0b2f23354.png)
+
+This will create a Grid and a Tilemap inside of it,
+ to use we need to create a palete
+
+## Palete
+The palete works in his own window, to addit select the Window / 2D / Tile Palete
+This window let us design the map just painting it
+
+![imagen](https://user-images.githubusercontent.com/70982281/190942807-ef1a7b84-8432-47f6-bcd9-0349f402b9ab.png)
+
+To create a palette just add it in the TilePalette folder
+
+![imagen](https://user-images.githubusercontent.com/70982281/190943042-f6a2b6e3-f629-4479-965b-88250c8d9f66.png)
+
 
 ## Tilemap Rules
 The tilemap rules let us develop a tilemap just using a brush, Unity decide which sprite will use depending on the rules
