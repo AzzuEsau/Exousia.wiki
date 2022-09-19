@@ -33,3 +33,11 @@ To read an input as a vector:
 To read a button:
 
 `public void OnJump (InputAction.CallbackContext value) => _jumping = value.ReadValueAsButton();`
+
+
+
+# Tilemap Rules
+The tilemap rules let us develop a tilemap just using a brush, Unity decide which sprite will use depending on the rules
+
+To install it go to the Package Manager and install Tilemap Extras
+![imagen](https://user-images.githubusercontent.com/70982281/190940320-9b4dbf96-0b98-4fe6-b55b-8d426e66a82c.png)
