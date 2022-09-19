@@ -35,15 +35,16 @@ To read a button:
 `public void OnJump (InputAction.CallbackContext value) => _jumping = value.ReadValueAsButton();`
 
 
+# Tilemap
 
-# Tilemap Rules
+## Tilemap Rules
 The tilemap rules let us develop a tilemap just using a brush, Unity decide which sprite will use depending on the rules
 
 To install it go to the Package Manager and install Tilemap Extras
 
 ![imagen](https://user-images.githubusercontent.com/70982281/190940320-9b4dbf96-0b98-4fe6-b55b-8d426e66a82c.png)
 
-## Create Rules
+### Create Rules
 The rules are defined by the developer, to only use one block to create a map, to do it do a right click in the Project window and select create a new rule
 
 ![imagen](https://user-images.githubusercontent.com/70982281/190942135-96c6dacc-dc9f-456c-b371-88cee925de22.png)
