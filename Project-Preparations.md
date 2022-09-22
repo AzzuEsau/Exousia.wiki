@@ -15,7 +15,7 @@ The input system require an input file to manage it, this file is divided by:
 - **Action**: Manage an specific action and map the specific button
 - **Action properties**: Select the input properties 
 
-## Input implementatio
+## Input implementation
 ### Game Object
 The game object must have the **player input** to use it in code
 
