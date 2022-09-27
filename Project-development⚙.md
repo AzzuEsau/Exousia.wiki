@@ -20,8 +20,27 @@ We need to create a Canvas, which will contain an empty object (LifeBar) and ins
 
 ![image](https://user-images.githubusercontent.com/60901794/192415582-e260f5e6-770c-4543-b425-0bca168c551d.png)
 
-
-Hearts must also be located on the screen
+Once we have this game objects, we need to locate the images within the map.
 
 ![image](https://user-images.githubusercontent.com/60901794/192415924-55547dbb-c03d-4b61-bc7e-e8fbfcb9d49b.png)
 
+It is time to create the script that will handle the operation of our life bar (or hearts of life).
+
+![image](https://user-images.githubusercontent.com/60901794/192422151-61cca901-e4e8-4cfc-b525-bccb9cbc4e3c.png)
+
+We declare the variables that we will use in our script. The `[Serialized]` is used to be able to visualize the variable within unity and to be able to alter it manually and see how it works.
+
+![image](https://user-images.githubusercontent.com/60901794/192422181-71be3d32-dc80-4488-8128-492d759f3902.png)
+
+In this function the variables are initialized and the full hearts are shown because when the game starts, the player's life is full.
+
+![image](https://user-images.githubusercontent.com/60901794/192422534-fd3bcbd7-d65e-4d23-8d00-93f17f19fc35.png)
+
+
+This function is used to show or hide hearts whenever the life value is altered.
+
+![image](https://user-images.githubusercontent.com/60901794/192423564-3efd3ea0-33a7-4f67-b6fd-1d7f27cd545c.png)
+
+And finally, these are the functions in charge of modifying the value of life, either to increase or decrease it.
+
+![image](https://user-images.githubusercontent.com/60901794/192423735-bb138b4d-e109-4480-a425-74e12a4ab2bb.png)
