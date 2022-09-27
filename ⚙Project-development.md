@@ -1,4 +1,4 @@
-# Scene manager🎭
+# 🎭Scene manager
 To begin, it is necessary to have established the scenes of the project, in this case it will be the main menu, control screen, credits, exit and the start of the game. Based on this, we can now create our respective scenes.
 
 <img src="https://user-images.githubusercontent.com/60901794/189514428-75cedce3-3121-4fb8-b9f4-5b219aec53fa.png" alt="drawing" width="400"/>
@@ -15,8 +15,7 @@ The script is added to the scene manager object and the function that will trigg
 
 <img src="https://user-images.githubusercontent.com/60901794/189552476-6a0a6c23-4260-46cf-a55a-a9bd747c28d7.png" alt="drawing" width="500"/>
 
-
-# Life bar❤
+# ❤Life bar
 We need to create a Canvas, which will contain an empty object (LifeBar) and inside this, we will have the 6 images that will represent the total life of the character.
 
 <img src="https://user-images.githubusercontent.com/60901794/192415582-e260f5e6-770c-4543-b425-0bca168c551d.png" alt="drawing" width="230"/>
