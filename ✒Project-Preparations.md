@@ -1,7 +1,7 @@
-# Unity Version✍
+# ✍Unity Version
 Execute the project using **2021.3.9f1**
 
-# Input System💻
+# 💻Input System
 Exousia uses the new unity input system which allow an easier develop of the videogame
 
 ## Installation
@@ -35,7 +35,7 @@ To read a button:
 `public void OnJump (InputAction.CallbackContext value) => _jumping = value.ReadValueAsButton();`
 
 
-# Tilemap🗺
+# 🗺Tilemap
 Tilemap is a powerful tool which allow the developer create maps in an easy way, like painting a map, background, etc.
 
 ## Create Tilemap
