@@ -43,3 +43,19 @@ This function is used to show or hide hearts whenever the life value is altered.
 And finally, these are the functions in charge of modifying the value of life, either to increase or decrease it.
 
 <img src="https://user-images.githubusercontent.com/60901794/192423735-bb138b4d-e109-4480-a425-74e12a4ab2bb.png" alt="drawing" width="350"/>
+
+# 👤Player
+
+The player is divided in many object, each part is responsable for some work in the player
+
+![imagen](https://user-images.githubusercontent.com/70982281/193160547-af432c79-3853-46e4-8b97-314e468b707a.png)
+
+The player script is the manager of all the components of the player and it's the responsible for the connection between them
+
+## 🎮 Player movement
+
+The player movement manage the input and move the character if the input say so.
+
+The script use many variables filled by the **Player script** which connect and manage all the player scripts
+
+![imagen](https://user-images.githubusercontent.com/70982281/193160748-ca896874-2b76-4ce7-83b6-446f1ac724e9.png)
