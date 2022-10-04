@@ -60,4 +60,16 @@ The script use many variables filled by the **Player script** which connect and 
 
 ![imagen](https://user-images.githubusercontent.com/70982281/193160748-ca896874-2b76-4ce7-83b6-446f1ac724e9.png)
 
-The use of those vairables is used on the Player
+The use of those vairables is used on the Player on the player call the movement each update 
+
+![imagen](https://user-images.githubusercontent.com/70982281/193729081-b163dd8d-0c94-4613-a236-75574ae7c4fb.png)
+
+The script check if the player is alive, then send execute the movement using 4 funcitons
+- Run, move the player if the input return a value
+- Gravity, modify the fall velocity depending on the return of the space input
+- ResetJumps, allow the player jump if the player is able to jump
+- Jump, apply the jumpt if the ResetJump allow it
+
+each function executes diferents actions depending on the target, also the script has a region for key dectection to get the input of the player
+
+
