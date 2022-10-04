@@ -59,3 +59,5 @@ The player movement manage the input and move the character if the input say so.
 The script use many variables filled by the **Player script** which connect and manage all the player scripts
 
 ![imagen](https://user-images.githubusercontent.com/70982281/193160748-ca896874-2b76-4ce7-83b6-446f1ac724e9.png)
+
+The use of those vairables is used on the Player
