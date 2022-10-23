@@ -72,4 +72,16 @@ The script check if the player is alive, then send execute the movement using 4 
 
 each function executes diferents actions depending on the target, also the script has a region for key dectection to get the input of the player
 
+# 💀 Enemies IA
+We use a simple IA for the enemies, the main idea is create a detection range to the enemy to detect the player, if the player is near by the enemy it will follow him to hurt him.
+
+The code is splited by inheritance, depending on:
+- Entity
+- Enemy
+- Enemy type (Flying enemy or Grounded Enemy)
+
+Each code work together to define the enemy behavior
+The enemy part manage the detection range and the player detection, aslo manage the hurt method which can be modify by the childs to hurt in specific way
+
+The enemy Type defines the movement, of the enemy
 
