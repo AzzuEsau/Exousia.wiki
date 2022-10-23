@@ -72,6 +72,12 @@ The script check if the player is alive, then send execute the movement using 4 
 
 each function executes diferents actions depending on the target, also the script has a region for key dectection to get the input of the player
 
+## 💖 Player Healt
+
+The player use the healt of the Entity Class, but it's ligated to the canvas, to show the player the life of his character uploading the life each cicle of the game
+
+The code is managed by the Player Class 
+
 # 💀 Enemies IA
 We use a simple IA for the enemies, the main idea is create a detection range to the enemy to detect the player, if the player is near by the enemy it will follow him to hurt him.
 
