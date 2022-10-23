@@ -87,3 +87,6 @@ The enemy Type defines the movement, of the enemy
 
 The movement is lineal, meaning the enemy just go to the player position, depending on the enemy phisics, it's easy to stuck an enemy by the IA
 
+All the enemies types must implement the movement type overwriting the Move fucntion form the *Enemy* as the grounded Enemy
+![imagen](https://user-images.githubusercontent.com/70982281/197417404-492e13af-f86a-4c15-b9ea-b96686bf94f5.png)
+
