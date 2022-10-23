@@ -85,3 +85,5 @@ The enemy part manage the detection range and the player detection, aslo manage 
 
 The enemy Type defines the movement, of the enemy
 
+The movement is lineal, meaning the enemy just go to the player position, depending on the enemy phisics, it's easy to stuck an enemy by the IA
+
