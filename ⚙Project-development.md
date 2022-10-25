@@ -1,56 +1,28 @@
 # 🎭Scene manager
 To begin, it is necessary to have established the scenes of the project, in this case it will be the main menu, control screen, credits, exit and the start of the game. Based on this, we can now create our respective scenes.
 
-<img src="https://user-images.githubusercontent.com/60901794/189514428-75cedce3-3121-4fb8-b9f4-5b219aec53fa.png" alt="drawing" width="400"/>
+<img src="https://user-images.githubusercontent.com/60901794/189514428-75cedce3-3121-4fb8-b9f4-5b219aec53fa.png" width="400"/>
 
 We need to create the image and buttons that correspond to the game scene.
 
-<img src="https://user-images.githubusercontent.com/60901794/189552280-d59d3b99-3187-4a0a-a4b5-531babc02835.png" alt="drawing" width="300"/>
+<img src="https://user-images.githubusercontent.com/60901794/189552280-d59d3b99-3187-4a0a-a4b5-531babc02835.png" width="300"/>
 
 We also need to add a script with its respective functions, which will be in charge of executing scene change actions every time a button is clicked.
 
-<img src="https://user-images.githubusercontent.com/60901794/189552430-09b251ef-073d-40ac-9a5c-d367aa2d85a5.png" alt="drawing" width="400"/>
+<img src="https://user-images.githubusercontent.com/60901794/189552430-09b251ef-073d-40ac-9a5c-d367aa2d85a5.png" width="400"/>
 
 The script is added to the scene manager object and the function that will trigger the scene change action is selected.
 
-<img src="https://user-images.githubusercontent.com/60901794/189552476-6a0a6c23-4260-46cf-a55a-a9bd747c28d7.png" alt="drawing" width="500"/>
+<img src="https://user-images.githubusercontent.com/60901794/189552476-6a0a6c23-4260-46cf-a55a-a9bd747c28d7.png" width="500"/>
 
-# ❤Life bar
-We need to create a Canvas, which will contain an empty object (LifeBar) and inside this, we will have the 6 images that will represent the total life of the character.
-
-<img src="https://user-images.githubusercontent.com/60901794/192415582-e260f5e6-770c-4543-b425-0bca168c551d.png" alt="drawing" width="230"/>
-
-Once we have this game objects, we need to locate the images within the map.
-
-<img src="https://user-images.githubusercontent.com/60901794/192415924-55547dbb-c03d-4b61-bc7e-e8fbfcb9d49b.png" alt="drawing" width="700"/>
-
-It is time to create the script that will handle the operation of our life bar (or hearts of life).
-
-<img src="https://user-images.githubusercontent.com/60901794/192422151-61cca901-e4e8-4cfc-b525-bccb9cbc4e3c.png" alt="drawing" width="500"/>
-
-We declare the variables that we will use in our script. The `[Serialized]` is used to be able to visualize the variable within unity and to be able to alter it manually and see how it works.
-
-<img src="https://user-images.githubusercontent.com/60901794/192422181-71be3d32-dc80-4488-8128-492d759f3902.png" alt="drawing" width="400"/>
-
-In this function the variables are initialized and the full hearts are shown because when the game starts, the player's life is full.
-
-<img src="https://user-images.githubusercontent.com/60901794/192425295-239fd779-ec64-4001-8c1a-617122e55b3a.png" alt="drawing" width="450"/>
-
-This function is used to show or hide hearts whenever the life value is altered.
-
-<img src="https://user-images.githubusercontent.com/60901794/192423564-3efd3ea0-33a7-4f67-b6fd-1d7f27cd545c.png" alt="drawing" width="350"/>
-
-And finally, these are the functions in charge of modifying the value of life, either to increase or decrease it.
-
-<img src="https://user-images.githubusercontent.com/60901794/192423735-bb138b4d-e109-4480-a425-74e12a4ab2bb.png" alt="drawing" width="350"/>
 
 # 👤Player
 
-The player is divided in many object, each part is responsable for some work in the player
+The player is divided in many object, each part is responsable for some work in the player.
 
-![imagen](https://user-images.githubusercontent.com/70982281/193160547-af432c79-3853-46e4-8b97-314e468b707a.png)
+<img src="https://user-images.githubusercontent.com/70982281/193160547-af432c79-3853-46e4-8b97-314e468b707a.png" width="350"/>
 
-The player script is the manager of all the components of the player and it's the responsible for the connection between them
+The player script is the manager of all the components of the player and it's the responsible for the connection between them. 
 
 ## 🎮 Player movement
 
@@ -60,17 +32,46 @@ The script use many variables filled by the **Player script** which connect and 
 
 ![imagen](https://user-images.githubusercontent.com/70982281/193160748-ca896874-2b76-4ce7-83b6-446f1ac724e9.png)
 
-The use of those vairables is used on the Player on the player call the movement each update 
+Those variables are used on the Player to call the movement on each update. 
 
 ![imagen](https://user-images.githubusercontent.com/70982281/193729081-b163dd8d-0c94-4613-a236-75574ae7c4fb.png)
 
-The script check if the player is alive, then send execute the movement using 4 funcitons
-- Run, move the player if the input return a value
-- Gravity, modify the fall velocity depending on the return of the space input
-- ResetJumps, allow the player jump if the player is able to jump
-- Jump, apply the jumpt if the ResetJump allow it
+The script checks if the player is alive, then send execute the movement using 4 functions:
+- Run: Moves the player if the input return a value.
+- Gravity: Modifies the fall velocity depending on the return of the space input.
+- ResetJumps: Allows the player jump if the player is able to jump.
+- Jump: Applies the jump if the ResetJump allow it.
 
-each function executes diferents actions depending on the target, also the script has a region for key dectection to get the input of the player
+Each function executes diferents actions depending on the target, also the script has a region for key dectection to get the input of the player.
+
+## ❤Life bar
+We need to create a Canvas, which will contain an empty object (LifeBar) and inside this, we will have the 6 images that will represent the total life of the character.
+
+<img src="https://user-images.githubusercontent.com/60901794/192415582-e260f5e6-770c-4543-b425-0bca168c551d.png" width="230"/>
+
+Once we have this game objects, we need to locate the images within the map.
+
+<img src="https://user-images.githubusercontent.com/60901794/192415924-55547dbb-c03d-4b61-bc7e-e8fbfcb9d49b.png" width="700"/>
+
+It is time to create the script that will handle the operation of our life bar (or hearts of life).
+
+<img src="https://user-images.githubusercontent.com/60901794/192422151-61cca901-e4e8-4cfc-b525-bccb9cbc4e3c.png" width="500"/>
+
+We declare the variables that we will use in our script. The `[Serialized]` is used to be able to visualize the variable within unity and to be able to alter it manually and see how it works.
+
+<img src="https://user-images.githubusercontent.com/60901794/192422181-71be3d32-dc80-4488-8128-492d759f3902.png" width="400"/>
+
+In this function the variables are initialized and the full hearts are shown because when the game starts, the player's life is full.
+
+<img src="https://user-images.githubusercontent.com/60901794/192425295-239fd779-ec64-4001-8c1a-617122e55b3a.png" width="450"/>
+
+This function is used to show or hide hearts whenever the life value is altered.
+
+<img src="https://user-images.githubusercontent.com/60901794/192423564-3efd3ea0-33a7-4f67-b6fd-1d7f27cd545c.png" width="350"/>
+
+And finally, these are the functions in charge of modifying the value of life, either to increase or decrease it.
+
+<img src="https://user-images.githubusercontent.com/60901794/192423735-bb138b4d-e109-4480-a425-74e12a4ab2bb.png" width="350"/>
 
 ## 💖 Player Healt
 
