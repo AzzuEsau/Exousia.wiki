@@ -44,6 +44,15 @@ The script checks if the player is alive, then send execute the movement using 4
 
 Each function executes diferents actions depending on the target, also the script has a region for key dectection to get the input of the player.
 
+In order to create the visual animation of the character's movement. First it is required to create the sprites and cut them within Unity.
+
+<img src="https://user-images.githubusercontent.com/60901794/197659326-cd2ca2b3-b89a-4440-8e08-85e19da02ea3.png" width="600"/>
+
+The animation must be created, automatically it also generates the corresponding controller
+
+<img src="https://user-images.githubusercontent.com/60901794/197660000-913b10ff-f1d4-4a4c-be79-1441834f7700.png" width="500"/>
+
+
 ## ❤Life bar
 We need to create a Canvas, which will contain an empty object (LifeBar) and inside this, we will have the 6 images that will represent the total life of the character.
 
