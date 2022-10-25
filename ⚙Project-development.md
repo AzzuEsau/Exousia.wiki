@@ -1,4 +1,4 @@
-# 🎭 Scene manager
+# 🎭Scene manager
 To begin, it is necessary to have established the scenes of the project, in this case it will be the main menu, control screen, credits, exit and the start of the game. Based on this, we can now create our respective scenes.
 
 <img src="https://user-images.githubusercontent.com/60901794/189514428-75cedce3-3121-4fb8-b9f4-5b219aec53fa.png" width="400"/>
@@ -16,7 +16,7 @@ The script is added to the scene manager object and the function that will trigg
 <img src="https://user-images.githubusercontent.com/60901794/189552476-6a0a6c23-4260-46cf-a55a-a9bd747c28d7.png" width="500"/>
 
 
-# 👤 Player
+# 👤Player
 
 The player is divided in many object, each part is responsable for some work in the player.
 
@@ -24,7 +24,7 @@ The player is divided in many object, each part is responsable for some work in 
 
 The player script is the manager of all the components of the player and it's the responsible for the connection between them. 
 
-## 🎮 Player movement
+## 🎮Player movement
 
 The player movement manage the input and move the character if the input say so.
 
@@ -44,7 +44,7 @@ The script checks if the player is alive, then send execute the movement using 4
 
 Each function executes diferents actions depending on the target, also the script has a region for key dectection to get the input of the player.
 
-## ❤ Life bar
+## ❤Life bar
 We need to create a Canvas, which will contain an empty object (LifeBar) and inside this, we will have the 6 images that will represent the total life of the character.
 
 <img src="https://user-images.githubusercontent.com/60901794/192415582-e260f5e6-770c-4543-b425-0bca168c551d.png" width="230"/>
@@ -73,13 +73,13 @@ And finally, these are the functions in charge of modifying the value of life, e
 
 <img src="https://user-images.githubusercontent.com/60901794/192423735-bb138b4d-e109-4480-a425-74e12a4ab2bb.png" width="350"/>
 
-## 💖 Player Healt
+## 💖Player Healt
 
 The player use the healt of the Entity Class, but it's ligated to the canvas, to show the player the life of his character uploading the life each cicle of the game
 
 The code is managed by the Player Class 
 
-# 💀 Enemies IA
+# 💀Enemies IA
 We use a simple IA for the enemies, the main idea is create a detection range to the enemy to detect the player, if the player is near by the enemy it will follow him to hurt him.
 
 The code is splited by inheritance, depending on:
