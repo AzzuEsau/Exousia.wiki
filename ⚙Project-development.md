@@ -15,7 +15,6 @@ The script is added to the scene manager object and the function that will trigg
 
 <img src="https://user-images.githubusercontent.com/60901794/189552476-6a0a6c23-4260-46cf-a55a-a9bd747c28d7.png" width="500"/>
 
-
 # 👤Player
 
 The player is divided in many object, each part is responsable for some work in the player.
@@ -52,6 +51,17 @@ The animation must be created, automatically it also generates the corresponding
 
 <img src="https://user-images.githubusercontent.com/60901794/197660000-913b10ff-f1d4-4a4c-be79-1441834f7700.png" width="500"/>
 
+When creating the animation, it is necessary to paste the sprites that will be displayed when moving the character.
+
+![image](https://user-images.githubusercontent.com/60901794/198207197-932a5286-596b-4d02-b670-d376a5e7cad9.png)
+
+Then we will create the animation tree, with the connection of states to which our character will go. We will also require parameters, this to connect the code with our animation in a visual way.
+
+![image](https://user-images.githubusercontent.com/60901794/198207930-115629d2-9e21-4973-9cc2-0170c9686dd3.png)
+
+Finally through the code is that we will connect the actions with the animation image of the character.
+
+<img src="https://user-images.githubusercontent.com/60901794/198209436-89a5272c-cdc7-49d1-8476-7cd5a5b08d37.png" width="600"/>
 
 ## ❤Life bar
 We need to create a Canvas, which will contain an empty object (LifeBar) and inside this, we will have the 6 images that will represent the total life of the character.
@@ -84,9 +94,9 @@ And finally, these are the functions in charge of modifying the value of life, e
 
 ## 💖Player Healt
 
-The player use the healt of the Entity Class, but it's ligated to the canvas, to show the player the life of his character uploading the life each cicle of the game
+The player use the healt of the Entity Class, but it's ligated to the canvas, to show the player the life of his character uploading the life each cicle of the game.
 
-The code is managed by the Player Class 
+The code is managed by the Player Class. 
 
 # 💀Enemies IA
 We use a simple IA for the enemies, the main idea is create a detection range to the enemy to detect the player, if the player is near by the enemy it will follow him to hurt him.
@@ -99,12 +109,11 @@ The code is splited by inheritance, depending on:
 Each code work together to define the enemy behavior
 The enemy part manage the detection range and the player detection, aslo manage the hurt method which can be modify by the childs to hurt in specific way
 
-The enemy Type defines the movement, of the enemy
+The enemy Type defines the movement, of the enemy.
 
-The movement is lineal, meaning the enemy just go to the player position, depending on the enemy phisics, it's easy to stuck an enemy by the IA
+The movement is lineal, meaning the enemy just go to the player position, depending on the enemy phisics, it's easy to stuck an enemy by the IA.
 
-All the enemies types must implement the movement type overwriting the Move fucntion form the *Enemy* as the grounded Enemy
-
+All the enemies types must implement the movement type overwriting the Move fucntion form the *Enemy* as the grounded Enemy.
 
 ![imagen](https://user-images.githubusercontent.com/70982281/197417404-492e13af-f86a-4c15-b9ea-b96686bf94f5.png)
 
